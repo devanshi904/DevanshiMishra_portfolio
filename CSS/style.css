@@ -1,0 +1,319 @@
+.container-fluid {
+    background-image: url("../images/galaxy.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.header {
+   
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    height: auto;
+    padding: 0;
+
+}
+
+.container-fluid a{
+font-size: 23px !important;
+font-weight: bold;
+margin-left: 10px;
+position: relative;
+}
+
+.container-fluid a::after{
+     content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background-color: aqua;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.container-fluid a:hover::after{
+    transform: scaleX(1);
+}
+
+.container-fluid a:hover{
+    background-color: coral;
+}
+.navbar-nav a:hover{
+    color: red !important;
+}
+#home {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.typing {
+  font-size: 40px;
+  font-weight: bold;
+  border-right: 3px solid black;
+  width: fit-content;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.myimage {
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    position: relative;
+    animation: move 2.0s infinite alternate ease-in-out;
+    box-shadow: 5px 5px 50px white;
+}
+.myimage:hover{
+    box-shadow: 10px 10px 80px white;
+    transition: 0.7s all ease-in-out;
+}
+@keyframes move{
+    0%{
+        top: 0;
+    }
+    100%{
+        top: 50px;
+    }
+}
+
+#home p {
+    color: white;
+    font-weight: bold;
+}
+
+
+#about {
+    height: auto;
+    width: 100%;
+}
+
+.console {
+  white-space: pre-line;
+  color: white;
+  font-size:25px;
+  font-weight: bold;
+  border: 5px solid white;
+  box-shadow: 10px 10px  100px black;
+  margin: 22px;
+  padding: 20px;
+}
+
+#about h2 {
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    padding: 20px;
+}
+
+#about p {
+    color: white;
+    font-size: 18px;
+    padding: 15px;
+    line-height: 40px;
+}
+
+#about img {
+    padding: 20px;
+}
+
+#Service {
+    height: auto;
+    width: 100%;
+}
+
+#Service h2 {
+     color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    padding: 20px;
+
+}
+
+#Service .card {
+    height: 350px;
+    padding: 30px;
+}
+
+.web-btn {
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px white;
+    padding: 5px;
+}
+
+.web-btn:hover {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    transform: translateY(5px);
+    transition: 0.8s all ease;
+}
+
+#Skills {
+    height: auto;
+    width: 100%;
+}
+
+#Skills h2 {
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    padding: 20px;
+
+}
+
+#Project {
+    height: auto;
+    width: 100%;
+
+}
+
+#Project h2{
+     color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    padding: 20px;
+}
+
+#contactus {
+    height: auto;
+    width: 100%;
+    margin-top: 20px;
+}
+
+#contactus h2 {
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    padding: 20px;
+
+}
+
+.detail {
+    height: 70px;
+    width: auto;
+    border: 2px solid white;
+    margin: auto;
+    background-color: transparent;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 12px 16px 50px gray;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.detail i {
+    font-size: 30px;
+    color: white;
+}
+
+.detail a {
+    text-decoration: none;
+    font-size: 30px;
+    color: white;
+    font-weight: bold;
+}
+.detail:hover{
+    transform: translateX(15px);
+    transition: 0.7s all ease;
+}
+.form-control{
+    background: transparent !important;
+}
+input[type="text"]{
+    color: white !important;
+    font-size: 20px !important;
+    padding: 5px;
+}
+input[type="email"]{
+    color: white !important;
+    font-size: 20px !important;
+    padding: 5px;
+}
+.w-icon{
+    position: fixed;
+    height: auto;
+    padding: 1opx;
+    cursor: pointer;
+    background-color: rgb(172, 47, 91);
+    font-weight: bold;
+    font-size: 20px;
+    z-index: 999;
+    top: 250px;
+    left:  1500px;
+}
+.para-res{
+    font-size: 18px;
+    letter-spacing: 0.8px;
+}
+textarea{
+    color: white !important;
+    font-size: 20px !important;
+    padding: 5px;
+}
+
+@media(max-width:992px){
+    
+    .burger{
+        height: 2px;
+        width: 10px;
+
+    }
+    #home .para-res{
+        font-size: 14px;
+        letter-spacing: 1px;
+        
+    }
+    .typing{
+        font-size: 25px;
+    }
+    
+   #Service .card-title{
+    font-size: 18px!important;
+    padding: 0!important;
+   } 
+   #Service .card-text {
+    font-size: 14px !important;
+   }
+   .web-btn{
+    padding: 2px;
+    font-size: 11px;
+   }
+}
+  @media(max-width:425px)
+  {
+   .myimage{
+    display: none;
+   }
+   #Service .card-title{
+    font-size: 25px!important;
+    padding: 0!important;
+   } 
+   #Service .card-text {
+    font-size: 16px !important;
+   }
+   .web-btn{
+    padding: 10px;
+    font-size: 15px;
+   }
+}
